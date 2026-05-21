@@ -1,0 +1,6 @@
+{
+  "name": "Aero Bank",
+  "description": "Futuristic digital neobank with investment tracking, deep spending intelligence, and the Vibe AI Financial Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
